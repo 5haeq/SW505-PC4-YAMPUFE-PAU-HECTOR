@@ -1,0 +1,6 @@
+{
+    "terminal.integrated.env.linux": {
+        "JAVA_HOME": "/usr/lib/jvm/default",
+        "PATH": "/usr/lib/jvm/default/bin:${env:PATH}"
+    }
+}

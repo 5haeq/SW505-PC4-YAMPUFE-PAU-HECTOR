@@ -1,0 +1,21 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Java: Compilar proyecto",
+            "type": "shell",
+            "command": "mkdir -p out && javac -d out src/matricula/*.java",
+            "problemMatcher": [
+                "$javac"
+            ],
+            "group": "build"
+        },
+        {
+            "label": "Java: Ejecutar sistema de matricula",
+            "type": "shell",
+            "command": "java -cp out matricula.Main",
+            "dependsOn": "Java: Compilar proyecto",
+            "problemMatcher": []
+        }
+    ]
+}
